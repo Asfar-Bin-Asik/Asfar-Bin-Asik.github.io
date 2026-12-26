@@ -3,7 +3,7 @@ const PORTFOLIO = {
     name: "Asfar Bin Asik",
     logo: "assets/ruet-logo.png",
     email: "asfarbinasik@gmail.com",
-    intro: "Undergraduate in Ceramic and Metallurgical Engineering at RUET, interested in ceramics, metallurgy and materials processing. I am building practical skills through laboratory and project work, and seeking opportunities in materials research.",
+    intro: "Undergraduate Student in Ceramic and Metallurgical Engineering at RUET, interested in ceramics, metallurgy and materials processing. I am building practical skills through laboratory and project work, and seeking opportunities in materials research.",
     photo: "assets/profile.jpg",
     cv: "assets/cv.pdf"
   },
